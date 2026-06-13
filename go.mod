@@ -1,4 +1,4 @@
-module github.com/kevin_napit/mssqluuid
+module github.com/kevinnapit/mssqluuid
 
 go 1.25.6
 
