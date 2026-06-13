@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"testing"
 
-	mssqluuid "github.com/kevin_napit/mssqluuid"
+	mssqluuid "github.com/kevinnapit/mssqluuid"
 )
 
 func TestNew(t *testing.T) {

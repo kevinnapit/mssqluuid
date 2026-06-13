@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/kevin_napit/mssqluuid"
+	"github.com/kevinnapit/mssqluuid"
 	// _ "github.com/denisenkom/go-mssqldb" // Uncomment when using real DB
 )
 

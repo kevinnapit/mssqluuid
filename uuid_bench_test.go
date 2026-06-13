@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/kevin_napit/mssqluuid"
+	"github.com/kevinnapit/mssqluuid"
 )
 
 // SQL Server mixed-endian bytes for benchmarking

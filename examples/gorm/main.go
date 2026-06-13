@@ -3,7 +3,7 @@ package main
 import (
 	"fmt"
 
-	"github.com/kevin_napit/mssqluuid"
+	"github.com/kevinnapit/mssqluuid"
 )
 
 // User model with SQL Server UUID
