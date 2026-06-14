@@ -3,7 +3,7 @@
 ## 🎯 Installation
 
 ```bash
-go get github.com/kevin_napit/mssqluuid
+go get github.com/kevinnapit/mssqluuid
 ```
 
 ## 🚀 Basic Usage (5 minutes)
@@ -11,7 +11,7 @@ go get github.com/kevin_napit/mssqluuid
 ### Step 1: Import the package
 
 ```go
-import "github.com/kevin_napit/mssqluuid"
+import "github.com/kevinnapit/mssqluuid"
 ```
 
 ### Step 2: Generate UUIDs
@@ -87,7 +87,7 @@ package main
 import (
     "database/sql"
     "fmt"
-    "github.com/kevin_napit/mssqluuid"
+    "github.com/kevinnapit/mssqluuid"
 )
 
 func main() {
@@ -153,7 +153,7 @@ package main
 import (
     "gorm.io/driver/sqlserver"
     "gorm.io/gorm"
-    "github.com/kevin_napit/mssqluuid"
+    "github.com/kevinnapit/mssqluuid"
 )
 
 type User struct {
@@ -199,7 +199,7 @@ package main
 import (
     "encoding/json"
     "fmt"
-    "github.com/kevin_napit/mssqluuid"
+    "github.com/kevinnapit/mssqluuid"
 )
 
 type APIResponse struct {
@@ -261,7 +261,7 @@ type User struct {
 
 ### After (CORRECT):
 ```go
-import "github.com/kevin_napit/mssqluuid"
+import "github.com/kevinnapit/mssqluuid"
 
 type User struct {
     ID mssqluuid.UUID `gorm:"type:uniqueidentifier"`
@@ -303,10 +303,10 @@ This package has minimal overhead:
 
 ## 🔗 Next Steps
 
-1. ⭐ [Star the project on GitHub](https://github.com/kevin_napit/mssqluuid)
+1. ⭐ [Star the project on GitHub](https://github.com/kevinnapit/mssqluuid)
 2. 📖 Read the [full documentation](README.md)
 3. 💻 Check out [more examples](examples/)
-4. 🐛 [Report issues](https://github.com/kevin_napit/mssqluuid/issues)
+4. 🐛 [Report issues](https://github.com/kevinnapit/mssqluuid/issues)
 
 ## 🤝 Need Help?
 
