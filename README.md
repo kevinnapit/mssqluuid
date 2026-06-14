@@ -35,7 +35,7 @@ db.QueryRow("SELECT uoid FROM users").Scan(&id)
 ## 📦 Installation
 
 ```bash
-go get github.com/kevin_napit/mssqluuid
+go get github.com/kevinnapit/mssqluuid
 ```
 
 ## 🚀 Quick Start
@@ -43,7 +43,7 @@ go get github.com/kevin_napit/mssqluuid
 ### With GORM
 
 ```go
-import "github.com/kevin_napit/mssqluuid"
+import "github.com/kevinnapit/mssqluuid"
 
 type User struct {
     ID   mssqluuid.UUID `gorm:"type:uniqueidentifier;primaryKey"`
@@ -66,7 +66,7 @@ fmt.Println(user.ID.String()) // Correctly formatted UUID
 ### With database/sql
 
 ```go
-import "github.com/kevin_napit/mssqluuid"
+import "github.com/kevinnapit/mssqluuid"
 
 // Read
 var id mssqluuid.UUID
