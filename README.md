@@ -1,7 +1,7 @@
 # mssqluuid - SQL Server UUID for Go
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/kevin_napit/mssqluuid.svg)](https://pkg.go.dev/github.com/kevin_napit/mssqluuid)
-[![Go Report Card](https://goreportcard.com/badge/github.com/kevin_napit/mssqluuid)](https://goreportcard.com/report/github.com/kevin_napit/mssqluuid)
+[![Go Reference](https://pkg.go.dev/badge/github.com/kevinnapit/mssqluuid.svg)](https://pkg.go.dev/github.com/kevinnapit/mssqluuid)
+[![Go Report Card](https://goreportcard.com/badge/github.com/kevinnapit/mssqluuid)](https://goreportcard.com/report/github.com/kevinnapit/mssqluuid)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 A Go package that provides proper SQL Server UNIQUEIDENTIFIER support with automatic mixed-endian byte order handling.
